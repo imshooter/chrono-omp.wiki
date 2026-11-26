@@ -57,7 +57,7 @@ The `ISO6801_*` names of pawn-chrono stay beside them.
 
 ## Reading
 
-[TimeParse](TimeParse) reads `%Y`, `%y`, `%m`, `%b`, `%B`, `%h`, `%d`, `%e`, `%a`, `%A`, `%H`, `%I` with `%p`, `%M`, `%S`, `%z`, `%Ez`, `%F`, `%T`, `%R`, `%D`, `%n`, `%t` and `%%` itself. Names are read whole or by their first three letters, in any case. Any other specifier is read by `std::chrono::parse`.
+[TimeParse](TimeParse) reads every specifier above. Names are read whole or by their first three letters, in any case, `%Z` is read and left out, `%I` needs `%p`, and a width before a specifier, as `%4Y`, is the most digits it takes. The date comes from the month and day, the day of the year with `%j`, the ISO week with `%G`, `%V` and `%u`, or a week with `%U` or `%W` and a weekday, in that order.
 
 ## Durations
 

@@ -3,7 +3,7 @@
 
 Chrono is an open.mp component for dates and times. It keeps timestamps and durations apart with a tag for each unit, writes and reads them in any time zone, and counts months and years as the calendar does. It takes the place of the [pawn-chrono](https://github.com/Southclaws/pawn-chrono) plugin with the same names, and every call is faster.
 
-This wiki describes version 0.1.0.
+This wiki describes version 0.2.0.
 
 ## Guides
 

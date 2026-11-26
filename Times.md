@@ -28,4 +28,4 @@ if (!TimeParse("2026-12-24 18:00", "%Y-%m-%d %H:%M", start)) {
 
 The text is read as a time of the zone, or of the offset it gives with `%z`. A time of day left out is midnight, and text after the format is left alone. A day the month does not have, as February 30th, is refused.
 
-The common specifiers are read by the component itself. Any other, as `%j` or a width, is handed to `std::chrono::parse`, which is slower but reads them all.
+It reads every specifier [TimeFormat](TimeFormat) writes, and a width before one is the most digits it takes, so `%4Y%2m%2d` reads `20180602`. A weekday read beside a date must be the weekday of that date.

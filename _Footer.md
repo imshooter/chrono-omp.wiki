@@ -1,1 +1,1 @@
-Chrono 0.1.0 · [Repository](https://github.com/imshooter/chrono-omp) · [Releases](https://github.com/imshooter/chrono-omp/releases) · [MIT License](https://github.com/imshooter/chrono-omp/blob/main/LICENSE)
+Chrono 0.2.0 · [Repository](https://github.com/imshooter/chrono-omp) · [Releases](https://github.com/imshooter/chrono-omp/releases) · [MIT License](https://github.com/imshooter/chrono-omp/blob/main/LICENSE)

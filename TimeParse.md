@@ -20,7 +20,7 @@ native bool:TimeParse(const string[], const format[], &Timestamp:output, const z
 
 ## Remarks
 
-An offset in the text, with `%z`, wins over the zone. A time of day left out is midnight, and text after the format is left alone. A time the clocks skip or repeat is taken as the earliest it can be.
+It reads every specifier of [TimeFormat](TimeFormat), and a width before one, as `%4Y`, is the most digits it takes. An offset in the text, with `%z`, wins over the zone. A time of day left out is midnight, and text after the format is left alone. A time the clocks skip or repeat is taken as the earliest it can be.
 
 ## Example
 
