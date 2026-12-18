@@ -6,6 +6,12 @@
 }
 ```
 
+On SA-MP the same key goes in `scriptfiles/chrono/config.cfg`, one setting to a line, and a line that starts with `#` is a comment:
+
+```
+time_zone Europe/London
+```
+
 `time_zone` is a name of the time zone database, as `America/New_York`, `Europe/Berlin` or `Asia/Tokyo`. Left empty, the zone of the machine is used. Daylight saving time follows the zone, so `Europe/London` is an hour ahead of UTC in summer.
 
 A script changes it while the server runs with [SetChronoTimeZone](SetChronoTimeZone), and reads it with [GetChronoTimeZone](GetChronoTimeZone).

@@ -1,4 +1,4 @@
-Chrono keeps the names, tags, constants and specifier defines of pawn-chrono, so a script compiles as it is, and a script built against pawn-chrono runs on the component.
+Chrono keeps the names, tags, constants and specifier defines of pawn-chrono, so a script compiles as it is, and a script built against pawn-chrono runs on Chrono.
 
 ## What changes
 
